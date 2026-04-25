@@ -30,7 +30,8 @@ El WAR resultante queda en `dist/AA2EV02.war`.
 
 - El `servlet-api.jar` incluido es solo un stub de compilación y se encuentra en `build-lib/`.
 - Para ejecutar en Tomcat necesitas un Tomcat real y el driver MySQL correcto en `Web/WEB-INF/lib`.
-- Usa `download-mysql-driver.cmd` para descargar el driver MySQL directamente en `Web/WEB-INF/lib`.
+- Usa `download-mysql-driver.cmd` para descargar automáticamente el driver MySQL más reciente disponible desde Maven Central.
+- Si la versión más reciente no está disponible, el script buscará versiones anteriores con jar público.
 - `database.sql/mysql-setup.sql` contiene el script SQL de creación de la base de datos y tabla.
 
 ## Requisitos de ejecución

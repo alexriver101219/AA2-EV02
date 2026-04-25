@@ -3,6 +3,7 @@ build-lib/
 dist/
 Web/WEB-INF/classes/
 Web/WEB-INF/clases/
+Web/WEB-INF/lib/mysql-connector-java-*.jar
 servlet-api-stub/bin/
 
 # IDE files
