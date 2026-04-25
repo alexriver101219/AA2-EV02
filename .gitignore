@@ -1,0 +1,21 @@
+# Build output
+build-lib/
+dist/
+Web/WEB-INF/classes/
+Web/WEB-INF/clases/
+servlet-api-stub/bin/
+
+# IDE files
+*.iml
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# JetBrains
+out/

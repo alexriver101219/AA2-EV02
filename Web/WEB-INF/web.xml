@@ -1,0 +1,23 @@
+<web-app>
+
+<servlet>
+    <servlet-name>DocumentoServlet</servlet-name>
+    <servlet-class>co.empresa.controller.DocumentoServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>DocumentoServlet</servlet-name>
+    <url-pattern>/documento</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>LoginServlet</servlet-name>
+    <servlet-class>co.empresa.controller.LoginServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>LoginServlet</servlet-name>
+    <url-pattern>/login</url-pattern>
+</servlet-mapping>
+
+</web-app>
